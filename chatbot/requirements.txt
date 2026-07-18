@@ -1,0 +1,20 @@
+# Python AI Chatbot — Requirements
+# =====================================
+# This project uses ONLY Python's built-in standard library.
+# No pip install or external packages are required!
+#
+# Python Version Required: 3.8 or higher
+# Download: https://www.python.org/downloads/
+#
+# Built-in modules used:
+#   tkinter       -> GUI framework (desktop window, buttons, text area)
+#   tkinter.font  -> Custom font configuration
+#   datetime      -> Current date and time
+#   re            -> Regular expressions for math expression detection
+#   random        -> Random selection of jokes, quotes, fallback responses
+#   threading     -> Background thread for typing effect simulation
+#   time          -> Sleep delay for realistic typing animation
+#   sys           -> System version check at startup
+#
+# To run the project:
+#   python main.py
